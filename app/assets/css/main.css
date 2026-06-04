@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+::selection {
+  @apply bg-brand-600 text-white;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600;
+}
+
+.enterprise-gradient {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.28), transparent 32rem),
+    radial-gradient(circle at bottom right, rgba(124, 58, 237, 0.24), transparent 30rem),
+    linear-gradient(135deg, #080b18 0%, #0f172a 54%, #172033 100%);
+}

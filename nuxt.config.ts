@@ -1,0 +1,53 @@
+export default defineNuxtConfig({
+  compatibilityDate: '2026-06-04',
+  devtools: { enabled: true },
+  srcDir: 'app/',
+  modules: [
+    '@pinia/nuxt',
+    '@vueuse/nuxt',
+    '@nuxtjs/tailwindcss',
+    '@nuxtjs/sitemap'
+  ],
+  css: ['~/assets/css/main.css'],
+  runtimeConfig: {
+    apiSecret: process.env.API_SECRET,
+    smtp: {
+      host: process.env.SMTP_HOST,
+      port: process.env.SMTP_PORT,
+      user: process.env.SMTP_USER,
+      pass: process.env.SMTP_PASS
+    },
+    public: {
+      appName: process.env.NUXT_PUBLIC_APP_NAME || 'Neural Enterprise',
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://example.com',
+      apiBaseUrl: process.env.NUXT_PUBLIC_API_BASE_URL || '/api'
+    }
+  },
+  app: {
+    head: {
+      htmlAttrs: { lang: 'en' },
+      charset: 'utf-8',
+      viewport: 'width=device-width, initial-scale=1',
+      link: [{ rel: 'icon', href: '/favicon.ico' }],
+      meta: [
+        { name: 'theme-color', content: '#0f172a' },
+        { name: 'format-detection', content: 'telephone=no' }
+      ]
+    }
+  },
+  site: {
+    url: process.env.NUXT_PUBLIC_SITE_URL || 'https://example.com',
+    name: process.env.NUXT_PUBLIC_APP_NAME || 'Neural Enterprise',
+    description: 'Enterprise Nuxt boilerplate for SaaS, AI platforms, corporate websites, and admin dashboards.'
+  },
+  routeRules: {
+    '/': { prerender: true },
+    '/api/**': { cors: true },
+    '/dashboard/**': { ssr: false },
+    '/admin/**': { ssr: false }
+  },
+  typescript: {
+    strict: true,
+    typeCheck: false
+  }
+})
