@@ -4,6 +4,26 @@
 
 :root {
   color-scheme: light;
+  --brand-primary: #2563eb;
+  --brand-secondary: #0f172a;
+  --brand-accent: #7c3aed;
+  --brand-background: #f8fafc;
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a;
+  --brand-muted: #64748b;
+  --brand-border: #e2e8f0;
+  --brand-success: #16a34a;
+  --brand-warning: #d97706;
+  --brand-error: #dc2626;
+  --brand-gradient-from: #080b18;
+  --brand-gradient-via: #1d4ed8;
+  --brand-gradient-to: #7c3aed;
+  --brand-heading-font: Inter, ui-sans-serif, system-ui, sans-serif;
+  --brand-body-font: Inter, ui-sans-serif, system-ui, sans-serif;
+  --brand-heading-weight: 800;
+  --brand-body-weight: 400;
+  --brand-heading-tracking: 0;
+  --brand-body-tracking: 0;
 }
 
 html {
@@ -11,7 +31,23 @@ html {
 }
 
 body {
-  @apply bg-slate-50 text-slate-900 antialiased;
+  background: var(--brand-background);
+  color: var(--brand-text);
+  font-family: var(--brand-body-font);
+  font-weight: var(--brand-body-weight);
+  letter-spacing: var(--brand-body-tracking);
+  @apply antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--brand-heading-font);
+  font-weight: var(--brand-heading-weight);
+  letter-spacing: var(--brand-heading-tracking);
 }
 
 ::selection {
@@ -24,7 +60,7 @@ body {
 
 .enterprise-gradient {
   background:
-    radial-gradient(circle at top left, rgba(37, 99, 235, 0.28), transparent 32rem),
-    radial-gradient(circle at bottom right, rgba(124, 58, 237, 0.24), transparent 30rem),
-    linear-gradient(135deg, #080b18 0%, #0f172a 54%, #172033 100%);
+    radial-gradient(circle at top left, color-mix(in srgb, var(--brand-primary) 30%, transparent), transparent 32rem),
+    radial-gradient(circle at bottom right, color-mix(in srgb, var(--brand-accent) 28%, transparent), transparent 30rem),
+    linear-gradient(135deg, var(--brand-gradient-from) 0%, var(--brand-gradient-via) 54%, var(--brand-gradient-to) 100%);
 }

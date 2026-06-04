@@ -1,5 +1,9 @@
 <template>
-  <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+  <div :class="brandDNA.getContainerClass()">
     <slot />
   </div>
 </template>
+
+<script setup lang="ts">
+const brandDNA = useBrandDNA()
+</script>

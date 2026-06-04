@@ -1,5 +1,9 @@
 <template>
-  <article class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+  <article class="p-6" :class="brandDNA.getCardClass()">
     <slot />
   </article>
 </template>
+
+<script setup lang="ts">
+const brandDNA = useBrandDNA()
+</script>

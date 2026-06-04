@@ -1,5 +1,8 @@
-import { footerGroups, navigation } from '~/utils/constants'
-
 export function useNavigation() {
-  return { navigation, footerGroups }
+  const brandDNA = useBrandDNA()
+  return {
+    navigation: brandDNA.navigation,
+    footerGroups: brandDNA.footer,
+    cta: computed(() => brandDNA.brand.value.navigation.cta)
+  }
 }

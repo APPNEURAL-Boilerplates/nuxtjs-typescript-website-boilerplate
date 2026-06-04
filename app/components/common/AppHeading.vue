@@ -1,10 +1,10 @@
 <template>
   <div :class="center ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'">
     <AppBadge v-if="eyebrow" class="mb-4">{{ eyebrow }}</AppBadge>
-    <component :is="level" class="text-3xl font-bold tracking-normal text-slate-950 sm:text-4xl" :class="dark ? 'text-white' : ''">
+    <component :is="level" class="text-3xl tracking-normal sm:text-4xl" :class="dark ? 'text-white' : 'text-[var(--brand-text)]'">
       {{ title }}
     </component>
-    <p v-if="description" class="mt-4 text-base leading-7" :class="dark ? 'text-slate-300' : 'text-slate-600'">
+    <p v-if="description" class="mt-4 text-base leading-7" :class="dark ? 'text-white/75' : 'text-[var(--brand-muted)]'">
       {{ description }}
     </p>
   </div>

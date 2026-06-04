@@ -4,7 +4,8 @@
     <input
       v-bind="$attrs"
       :value="modelValue"
-      class="focus-ring w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400"
+      class="focus-ring w-full border border-[var(--brand-border)] bg-[var(--brand-surface)] px-4 py-3 text-sm text-[var(--brand-text)] placeholder:text-[var(--brand-muted)]"
+      :class="radiusClass"
       @input="$emit('update:modelValue', ($event.target as HTMLInputElement).value)"
     >
   </label>
@@ -13,4 +14,14 @@
 <script setup lang="ts">
 defineProps<{ label?: string, modelValue?: string }>()
 defineEmits<{ 'update:modelValue': [value: string] }>()
+const { layout } = useBrandDNA()
+const radiusClass = computed(() => ({
+  none: 'rounded-none',
+  sm: 'rounded-sm',
+  md: 'rounded-md',
+  lg: 'rounded-lg',
+  xl: 'rounded-xl',
+  '2xl': 'rounded-2xl',
+  full: 'rounded-full'
+}[layout.value.buttonRadius]))
 </script>

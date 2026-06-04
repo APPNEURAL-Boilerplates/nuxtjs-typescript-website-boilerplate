@@ -8,6 +8,9 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
     '@nuxtjs/sitemap'
   ],
+  components: [
+    { path: '~/components', pathPrefix: false }
+  ],
   css: ['~/assets/css/main.css'],
   runtimeConfig: {
     apiSecret: process.env.API_SECRET,
@@ -20,6 +23,7 @@ export default defineNuxtConfig({
     public: {
       appName: process.env.NUXT_PUBLIC_APP_NAME || 'Neural Enterprise',
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://example.com',
+      brand: process.env.NUXT_PUBLIC_BRAND || 'default',
       apiBaseUrl: process.env.NUXT_PUBLIC_API_BASE_URL || '/api'
     }
   },
@@ -31,7 +35,10 @@ export default defineNuxtConfig({
       link: [{ rel: 'icon', href: '/favicon.ico' }],
       meta: [
         { name: 'theme-color', content: '#0f172a' },
-        { name: 'format-detection', content: 'telephone=no' }
+        { name: 'format-detection', content: 'telephone=no' },
+        { name: 'description', content: 'BrandDNA-powered Nuxt website boilerplate for reusable brand websites.' },
+        { property: 'og:type', content: 'website' },
+        { name: 'twitter:card', content: 'summary_large_image' }
       ]
     }
   },

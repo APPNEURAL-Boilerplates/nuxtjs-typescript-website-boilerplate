@@ -3,6 +3,8 @@
     <HeroSection />
     <LogoCloud />
     <StatsSection />
+    <ProblemSolutionSection />
+    <MarketingSEOSection />
     <FeatureGrid />
     <HowItWorks />
     <UseCases />

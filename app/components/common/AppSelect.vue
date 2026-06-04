@@ -3,7 +3,8 @@
     <span v-if="label" class="mb-2 block text-sm font-medium text-slate-700">{{ label }}</span>
     <select
       :value="modelValue"
-      class="focus-ring w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900"
+      class="focus-ring w-full border border-[var(--brand-border)] bg-[var(--brand-surface)] px-4 py-3 text-sm text-[var(--brand-text)]"
+      :class="radiusClass"
       @change="$emit('update:modelValue', ($event.target as HTMLSelectElement).value)"
     >
       <option v-for="option in options" :key="option.value" :value="option.value">{{ option.label }}</option>
@@ -14,4 +15,14 @@
 <script setup lang="ts">
 defineProps<{ label?: string, modelValue?: string, options: Array<{ label: string, value: string }> }>()
 defineEmits<{ 'update:modelValue': [value: string] }>()
+const { layout } = useBrandDNA()
+const radiusClass = computed(() => ({
+  none: 'rounded-none',
+  sm: 'rounded-sm',
+  md: 'rounded-md',
+  lg: 'rounded-lg',
+  xl: 'rounded-xl',
+  '2xl': 'rounded-2xl',
+  full: 'rounded-full'
+}[layout.value.buttonRadius]))
 </script>

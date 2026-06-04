@@ -1,5 +1,14 @@
 <template>
-  <span class="inline-flex items-center rounded-full border border-brand-100 bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
+  <span class="inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold" :class="badgeClass">
     <slot />
   </span>
 </template>
+
+<script setup lang="ts">
+const { brand } = useBrandDNA()
+const badgeClass = computed(() => {
+  if (brand.value.components.badgeVariant === 'solid') return 'bg-[var(--brand-primary)] text-white'
+  if (brand.value.components.badgeVariant === 'outline') return 'border border-[var(--brand-primary)] text-[var(--brand-primary)]'
+  return 'border border-[var(--brand-border)] bg-[var(--brand-primary)]/10 text-[var(--brand-primary)]'
+})
+</script>

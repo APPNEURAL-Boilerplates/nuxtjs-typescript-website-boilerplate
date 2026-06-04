@@ -1,5 +1,5 @@
 <template>
-  <section class="py-16 sm:py-20" :class="tone === 'dark' ? 'enterprise-gradient text-white' : tone === 'muted' ? 'bg-slate-100' : 'bg-white'">
+  <section :class="brandDNA.getSectionClass(tone)">
     <AppContainer>
       <slot />
     </AppContainer>
@@ -8,4 +8,5 @@
 
 <script setup lang="ts">
 withDefaults(defineProps<{ tone?: 'light' | 'dark' | 'muted' }>(), { tone: 'light' })
+const brandDNA = useBrandDNA()
 </script>

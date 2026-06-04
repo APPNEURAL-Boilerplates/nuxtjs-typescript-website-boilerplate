@@ -1,24 +1,24 @@
 <template>
   <AppSection tone="dark" class="overflow-hidden">
-    <div class="grid items-center gap-12 py-8 lg:grid-cols-[1.05fr_0.95fr]">
-      <div>
-        <AppBadge>Enterprise Nuxt Boilerplate</AppBadge>
-        <h1 class="mt-6 text-4xl font-bold tracking-normal text-white sm:text-5xl lg:text-6xl">
-          Build premium SaaS and AI platform websites faster.
+    <div class="grid items-center gap-12 py-8" :class="heroGridClass">
+      <div :class="brand.layout.heroVariant === 'centered' || brand.layout.heroVariant === 'gradient' ? 'mx-auto max-w-4xl text-center' : ''">
+        <AppBadge>{{ brand.content.tone }} brand system</AppBadge>
+        <h1 class="mt-6 text-4xl tracking-normal text-white sm:text-5xl lg:text-6xl">
+          {{ brand.identity.tagline }}
         </h1>
-        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-          A complete Nuxt 4 foundation with reusable components, SEO-ready pages, server APIs, Pinia stores, middleware, dashboards, and admin structure.
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-white/75" :class="brand.layout.heroVariant === 'centered' || brand.layout.heroVariant === 'gradient' ? 'mx-auto' : ''">
+          {{ brand.identity.description }}
         </p>
-        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-          <AppButton to="/request-demo">Request demo</AppButton>
-          <AppButton variant="secondary" to="/platform/overview">Explore platform</AppButton>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row" :class="brand.layout.heroVariant === 'centered' || brand.layout.heroVariant === 'gradient' ? 'justify-center' : ''">
+          <AppButton :to="brand.navigation.cta.to">{{ brand.content.primaryCTA }}</AppButton>
+          <AppButton variant="secondary" to="/platform/overview">{{ brand.content.secondaryCTA }}</AppButton>
         </div>
       </div>
-      <div class="rounded-lg border border-white/10 bg-white/10 p-5 shadow-enterprise backdrop-blur">
+      <div v-if="brand.layout.heroVariant !== 'centered' && brand.layout.heroVariant !== 'gradient'" class="rounded-lg border border-white/10 bg-white/10 p-5 shadow-enterprise backdrop-blur">
         <div class="grid gap-4">
           <div v-for="metric in metrics" :key="metric.label" class="rounded-lg bg-white p-5">
-            <p class="text-3xl font-bold text-slate-950">{{ metric.value }}</p>
-            <p class="mt-1 text-sm text-slate-600">{{ metric.label }}</p>
+            <p class="text-3xl font-bold text-[var(--brand-text)]">{{ metric.value }}</p>
+            <p class="mt-1 text-sm text-[var(--brand-muted)]">{{ metric.label }}</p>
           </div>
         </div>
       </div>
@@ -27,9 +27,11 @@
 </template>
 
 <script setup lang="ts">
+const { brand } = useBrandDNA()
 const metrics = [
-  { value: '80+', label: 'starter pages and routes' },
-  { value: '40+', label: 'reusable components and sections' },
-  { value: '5', label: 'server API route templates' }
+  { value: '1', label: 'BrandDNA file controls the website' },
+  { value: '4', label: 'example brands ready to switch' },
+  { value: '95', label: 'page files using shared sections' }
 ]
+const heroGridClass = computed(() => brand.value.layout.heroVariant === 'centered' || brand.value.layout.heroVariant === 'gradient' ? 'lg:grid-cols-1' : 'lg:grid-cols-[1.05fr_0.95fr]')
 </script>
