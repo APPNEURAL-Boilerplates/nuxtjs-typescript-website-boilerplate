@@ -47,6 +47,17 @@ export default defineNuxtConfig({
     name: process.env.NUXT_PUBLIC_APP_NAME || 'Neural Enterprise',
     description: 'Enterprise Nuxt boilerplate for SaaS, AI platforms, corporate websites, and admin dashboards.'
   },
+  sitemap: {
+    sources: [
+      '/api/__sitemap__/urls'
+    ],
+    exclude: [
+      '/admin/**',
+      '/dashboard/**',
+      '/auth/**',
+      '/maintenance'
+    ]
+  },
   routeRules: {
     '/': { prerender: true },
     '/api/**': { cors: true },

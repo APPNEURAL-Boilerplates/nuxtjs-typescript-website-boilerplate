@@ -65,10 +65,79 @@ The SEO composable uses this DNA to set:
 - robots directives
 - keyword metadata
 - OG URL and image
+- Twitter card tags
 - preconnect links
-- JSON-LD schema foundations for Organization, WebSite, Service, SoftwareApplication, and related schema types
+- JSON-LD schema foundations for Organization, WebSite, Product, Service, FAQPage, Article, BreadcrumbList, LocalBusiness, SoftwareApplication, and related schema types
+
+Additional SEO utilities and components are included for:
+
+- clean slug generation and keyword mapping
+- meta title and meta description length validation
+- canonical URL generation
+- breadcrumb schema
+- FAQ, article, organization, product, and service schema
+- internal link blocks
+- dynamic authority-page route generation
+- analytics and conversion event tracking readiness
+
+Ranking-focused page families include:
+
+```txt
+/features
+/features/[slug]
+/use-cases
+/use-cases/[slug]
+/compare
+/compare/[slug]
+/alternatives
+/alternatives/[slug]
+/best
+/best/[slug]
+/guides
+/guides/[slug]
+/glossary
+/glossary/[slug]
+/faqs
+/faqs/[category]
+/customers
+/customers/[slug]
+/case-studies
+/case-studies/[slug]
+/resources
+/resources/[slug]
+/tools
+/tools/[slug]
+/templates
+/templates/[slug]
+/free-resources
+/free-resources/[slug]
+/learn
+/learn/[slug]
+```
+
+Every major public page should be built with:
+
+- one clear H1 and a structured H2/H3 hierarchy
+- unique title and meta description
+- canonical URL
+- Open Graph and Twitter tags
+- schema markup
+- internal links
+- CTA section
+- FAQ section where relevant
+- keyword-aware content structure
+- direct answer blocks for AI search and answer engines
+- trust, proof, and EEAT signals
 
 The intended outcome is a high-quality SEO and conversion foundation for category-leading websites. Actual ranking depends on content quality, backlinks, market competition, domain authority, technical deployment, indexing, and ongoing optimization.
+
+Final quality goal:
+
+```txt
+Same Codebase + BrandDNA + MarketingSEO DNA = Multi-brand, ranking-focused, conversion-ready website engine.
+```
+
+Changing one BrandDNA file should change brand identity, design, layout style, tone, navigation, footer, SEO strategy, keyword targeting, marketing positioning, CTA strategy, page structure, and conversion flow. The boilerplate is intended to provide the strongest practical foundations for high ranking potential without claiming guaranteed rankings.
 
 Brand files live in:
 
