@@ -1,5 +1,5 @@
 {
-  "name": "enterprise-nuxt-boilerplate",
+  "name": "@appneural/enterprise-nuxt-boilerplate",
   "private": true,
   "type": "module",
   "scripts": {
