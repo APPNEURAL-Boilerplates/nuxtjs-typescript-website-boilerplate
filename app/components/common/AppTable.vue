@@ -1,5 +1,5 @@
 <template>
-  <div class="overflow-hidden rounded-lg border border-slate-200 bg-white">
+  <div class="overflow-hidden rounded-none border border-slate-200 bg-white">
     <table class="min-w-full divide-y divide-slate-200 text-sm">
       <thead class="bg-slate-50 text-left text-slate-600">
         <tr><th v-for="column in columns" :key="column.key" class="px-4 py-3 font-semibold">{{ column.label }}</th></tr>

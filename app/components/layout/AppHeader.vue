@@ -5,7 +5,7 @@
         <BrandLogo />
         <nav class="hidden items-center gap-1 lg:flex" :class="brand.layout.headerVariant === 'centered' ? 'absolute left-1/2 -translate-x-1/2' : ''">
           <div v-for="item in navigation" :key="item.to" class="group relative">
-            <NuxtLink class="rounded-lg px-3 py-2 text-sm font-semibold text-[var(--brand-muted)] hover:bg-[var(--brand-background)] hover:text-[var(--brand-text)]" :to="item.to">{{ item.label }}</NuxtLink>
+            <NuxtLink class="rounded-none px-3 py-2 text-sm font-semibold text-[var(--brand-muted)] hover:bg-[var(--brand-background)] hover:text-[var(--brand-text)]" :to="item.to">{{ item.label }}</NuxtLink>
             <MegaMenu v-if="item.children" :items="item.children" />
           </div>
         </nav>
@@ -14,7 +14,7 @@
           <AppButton variant="ghost" to="/auth/login">Login</AppButton>
           <AppButton :to="brand.navigation.cta.to">{{ brand.navigation.cta.label }}</AppButton>
         </div>
-        <button class="focus-ring rounded-lg p-2 lg:hidden" aria-label="Open menu" @click="ui.toggleMobileMenu">
+        <button class="focus-ring rounded-none p-2 lg:hidden" aria-label="Open menu" @click="ui.toggleMobileMenu">
           <span class="block h-0.5 w-6 bg-[var(--brand-text)]" />
           <span class="mt-1.5 block h-0.5 w-6 bg-[var(--brand-text)]" />
           <span class="mt-1.5 block h-0.5 w-6 bg-[var(--brand-text)]" />

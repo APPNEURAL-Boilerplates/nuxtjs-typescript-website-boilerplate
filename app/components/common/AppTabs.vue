@@ -4,7 +4,7 @@
       <button
         v-for="tab in tabs"
         :key="tab.value"
-        class="focus-ring rounded-t-lg px-4 py-3 text-sm font-semibold"
+        class="focus-ring rounded-none px-4 py-3 text-sm font-semibold"
         :class="modelValue === tab.value ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100'"
         @click="$emit('update:modelValue', tab.value)"
       >

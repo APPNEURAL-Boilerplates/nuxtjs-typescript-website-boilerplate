@@ -39,8 +39,8 @@ export const techlyupBrand: BrandDNA = {
     heroVariant: 'split',
     container: 'wide',
     sectionSpacing: 'normal',
-    cardRadius: 'md',
-    buttonRadius: 'md'
+    cardRadius: 'none',
+    buttonRadius: 'none'
   },
   components: {
     buttonVariant: 'solid',

@@ -6,7 +6,7 @@
         v-for="link in links"
         :key="link.to"
         :to="link.to"
-        class="rounded-lg border border-slate-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-sm"
+        class="rounded-none border border-slate-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-sm"
       >
         <h3 class="text-base font-semibold text-slate-950">{{ link.label }}</h3>
         <p class="mt-2 text-sm leading-6 text-slate-600">{{ link.description }}</p>

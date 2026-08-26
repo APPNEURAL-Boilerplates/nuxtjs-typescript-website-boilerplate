@@ -14,9 +14,9 @@
           <AppButton variant="secondary" to="/platform/overview">{{ brand.content.secondaryCTA }}</AppButton>
         </div>
       </div>
-      <div v-if="brand.layout.heroVariant !== 'centered' && brand.layout.heroVariant !== 'gradient'" class="rounded-lg border border-white/10 bg-white/10 p-5 shadow-enterprise backdrop-blur">
+      <div v-if="brand.layout.heroVariant !== 'centered' && brand.layout.heroVariant !== 'gradient'" class="rounded-none border border-white/10 bg-white/10 p-5 shadow-enterprise backdrop-blur">
         <div class="grid gap-4">
-          <div v-for="metric in metrics" :key="metric.label" class="rounded-lg bg-white p-5">
+          <div v-for="metric in metrics" :key="metric.label" class="rounded-none bg-white p-5">
             <p class="text-3xl font-bold text-[var(--brand-text)]">{{ metric.value }}</p>
             <p class="mt-1 text-sm text-[var(--brand-muted)]">{{ metric.label }}</p>
           </div>

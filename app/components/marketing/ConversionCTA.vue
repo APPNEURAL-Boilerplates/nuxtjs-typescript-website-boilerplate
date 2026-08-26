@@ -1,5 +1,5 @@
 <template>
-  <div class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+  <div class="rounded-none border border-slate-200 bg-white p-6 shadow-sm">
     <h2 class="text-2xl font-bold tracking-normal text-slate-950">{{ title }}</h2>
     <p class="mt-3 text-sm leading-6 text-slate-600">{{ description }}</p>
     <div class="mt-6 flex flex-col gap-3 sm:flex-row">

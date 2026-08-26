@@ -39,8 +39,8 @@ export const smartlyupBrand: BrandDNA = {
     heroVariant: 'gradient',
     container: 'wide',
     sectionSpacing: 'normal',
-    cardRadius: '2xl',
-    buttonRadius: 'full'
+    cardRadius: 'none',
+    buttonRadius: 'none'
   },
   components: {
     buttonVariant: 'gradient',

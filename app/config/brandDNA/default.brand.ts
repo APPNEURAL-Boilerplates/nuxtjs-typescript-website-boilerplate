@@ -39,8 +39,8 @@ export const defaultBrand: BrandDNA = {
     heroVariant: 'enterprise',
     container: 'wide',
     sectionSpacing: 'relaxed',
-    cardRadius: 'lg',
-    buttonRadius: 'lg'
+    cardRadius: 'none',
+    buttonRadius: 'none'
   },
   components: {
     buttonVariant: 'solid',
