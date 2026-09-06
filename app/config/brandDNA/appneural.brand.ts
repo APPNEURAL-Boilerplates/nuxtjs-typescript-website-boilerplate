@@ -3,7 +3,7 @@ import { createMarketingSEODNA } from './marketingSEO'
 
 export const appneuralBrand: BrandDNA = {
   identity: {
-    name: 'AppNeural',
+    name: 'APPNEURAL',
     tagline: 'AI-native product studio for enterprise systems.',
     description: 'A premium technology ecosystem for agentic AI platforms, microservices, automation systems, and digital products.',
     logo: { light: '/images/appneural-light.svg', dark: '/images/appneural-dark.svg', icon: '/images/appneural-icon.svg' },
@@ -50,12 +50,12 @@ export const appneuralBrand: BrandDNA = {
   },
   content: {
     tone: 'premium',
-    primaryCTA: 'Build with AppNeural',
+    primaryCTA: 'Build with APPNEURAL',
     secondaryCTA: 'Explore AI systems'
   },
   seo: {
-    title: 'AppNeural',
-    titleTemplate: '%s | AppNeural',
+    title: 'APPNEURAL',
+    titleTemplate: '%s | APPNEURAL',
     description: 'AI-native product studio for enterprise agentic platforms, automation, microservices, and digital products.',
     keywords: ['agentic AI', 'AI product studio', 'microservices', 'automation', 'enterprise AI'],
     ogImage: '/images/og-appneural.png'
@@ -83,11 +83,11 @@ export const appneuralBrand: BrandDNA = {
     ]
   },
   marketingSEO: createMarketingSEODNA({
-    brandName: 'AppNeural',
+    brandName: 'APPNEURAL',
     category: 'AI-native product studio',
     audience: ['enterprise leaders', 'AI product teams', 'startup founders', 'platform engineering teams'],
     primaryProblem: 'Enterprises need reliable AI-native products, agentic platforms, microservices, and automation systems without fragmented delivery.',
-    uniqueValueProposition: 'AppNeural designs and builds premium agentic AI platforms, automation systems, microservices, and digital products.',
+    uniqueValueProposition: 'APPNEURAL designs and builds premium agentic AI platforms, automation systems, microservices, and digital products.',
     differentiation: ['agentic AI product studio', 'microservices architecture', 'enterprise automation', 'premium technology ecosystem', 'AI-native delivery'],
     competitors: ['traditional software agency', 'AI consulting firm', 'low-code automation platform'],
     trustFactors: ['enterprise architecture mindset', 'AI-native engineering', 'security-first delivery', 'microservices expertise'],
@@ -96,7 +96,7 @@ export const appneuralBrand: BrandDNA = {
     longTailKeywords: ['best AI product studio for enterprise platforms', 'agentic AI platform development company', 'build enterprise automation systems with AI'],
     localKeywords: ['AI product studio india', 'enterprise AI automation company india'],
     pillarBase: 'ai-platform',
-    primaryCTA: 'Build with AppNeural',
+    primaryCTA: 'Build with APPNEURAL',
     secondaryCTA: 'Explore AI systems',
     leadMagnets: ['agentic AI readiness checklist', 'enterprise automation blueprint', 'AI product architecture guide'],
     schemaTypes: ['Organization', 'WebSite', 'SoftwareApplication', 'Service', 'Product', 'FAQPage', 'BreadcrumbList'],
